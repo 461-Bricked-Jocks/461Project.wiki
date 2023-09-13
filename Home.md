@@ -34,3 +34,9 @@ As a team, we are using a variety of different tools in order to collaborate eff
 
 
 ## Implementation Methodology
+Our team will use the recommended software stack:
+
+* Backend software = Python
+* Front End Software = React.js + HTML + CSS
+* Database = MongoDB
+* Deployment = Heroku (tentative to change to a cloud provider)
