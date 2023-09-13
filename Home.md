@@ -29,7 +29,7 @@
 As a team, we are using a variety of different tools in order to collaborate effectively with one another including but not limited to :
 * For Communication: Discord and SMS
 * For Progress Management and Work Items: Jira 
-* For software collaberation : Github
+* For software Version Management : Github
 
 
 
