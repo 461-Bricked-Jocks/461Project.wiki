@@ -7,15 +7,30 @@
 
 ### Jesus Hernandez
 
-* 4th Year ECE, blah blah blah
+4th Year ECE, blah blah blah
 
 ### Kiet Le 
+
+
 ### Richard Pham
+
+
 ### Claudio Medina
+
+
 ### Bryant Thai
+
+
 
 ## sprint Velocity
 
 ## collaboration tools
+
+As a team, we are using a variety of different tools in order to collaborate effectively with one another including but not limited to :
+* For Communication: Discord and SMS
+* For Progress Management and Work Items: Jira 
+* For software collaberation : Github
+
+
 
 ## Implementation Methodology
