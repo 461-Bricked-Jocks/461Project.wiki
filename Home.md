@@ -1,13 +1,11 @@
 # Project Plan - 461 Project wiki!
 
 
-
-
 ## Team Members
 
 ### Jesus Hernandez
 
-4th Year ECE, blah blah blah
+4th Year ECE, on the software track. 
 
 ### Kiet Le 
 
