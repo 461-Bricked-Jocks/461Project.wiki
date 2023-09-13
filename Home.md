@@ -4,11 +4,12 @@
 
 
 ## Team Members
-Jesus Hernandez
-Kiet Le 
-Richard Pham
-Claudio Medina
-Bryant Thai
+
+* Jesus Hernandez
+* Kiet Le 
+* Richard Pham
+* Claudio Medina
+* Bryant Thai
 
 ## sprint Velocity
 
