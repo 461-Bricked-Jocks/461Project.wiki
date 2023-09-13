@@ -6,13 +6,16 @@
 ## Team Members
 
 ### Jesus Hernandez
+
+* 4th Year ECE, blah blah blah
+
 ### Kiet Le 
 ### Richard Pham
 ### Claudio Medina
 ### Bryant Thai
 
-## Sprint Velocity
+## sprint Velocity
 
-## Collaboration Tools
+## collaboration tools
 
 ## Implementation Methodology
