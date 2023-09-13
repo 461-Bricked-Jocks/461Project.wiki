@@ -22,9 +22,9 @@
 
 
 
-## sprint Velocity
+## Sprint Velocity
 
-## collaboration tools
+## Collaboration Tools
 
 As a team, we are using a variety of different tools in order to collaborate effectively with one another including but not limited to :
 * For Communication: Discord and SMS
