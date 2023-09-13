@@ -24,6 +24,8 @@
 
 ## Sprint Velocity
 
+We will be breaking the project up to be completed into 10 different sprints each lasting about 1 week. Each sprint will have 1 big feature assigned to it and multiple small things we need to get done as a group and sub-features/tasks for the main feature.
+
 ## Collaboration Tools
 
 As a team, we are using a variety of different tools in order to collaborate effectively with one another including but not limited to :
