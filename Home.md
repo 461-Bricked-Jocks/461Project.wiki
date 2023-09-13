@@ -11,8 +11,8 @@
 ### Claudio Medina
 ### Bryant Thai
 
-## sprint Velocity
+## Sprint Velocity
 
-## collaboration tools
+## Collaboration Tools
 
 ## Implementation Methodology
