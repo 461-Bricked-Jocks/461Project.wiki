@@ -22,7 +22,8 @@
 
 ## Sprint Velocity
 
-We will be breaking the project up to be completed into 10 different sprints each lasting about 1 week. Each sprint will have 1 big feature assigned to it and multiple small things we need to get done as a group and sub-features/tasks for the main feature.
+We will be breaking the project up to be completed into 10 different sprints each lasting about 1 week. Each sprint will have 1 big feature assigned to it and multiple small things we need to get done as a group and sub-features/tasks for the main feature. essentially we estimate that our sprint velocity will be about 4 to 5 work items per sprint
+
 
 ## Collaboration Tools
 
