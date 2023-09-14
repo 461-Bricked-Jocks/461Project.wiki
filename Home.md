@@ -6,6 +6,7 @@
 ### Jesus Hernandez
 
 4th Year ECE, Software Engineering. 
+Jesushernandez61302@gmail.com
 
 ### Kiet Le 
 
