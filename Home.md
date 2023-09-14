@@ -10,7 +10,6 @@
 ### Kiet Le 
 
 Kietle24@utexas.edu
-4th Year ECE, Software Engineering.
 
 ### Richard Pham
 
