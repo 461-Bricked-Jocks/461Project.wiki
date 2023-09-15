@@ -24,7 +24,7 @@ Bryant.thai11@utexas.edu
 
 ## Sprint Velocity
 
-We will be breaking the project up to be completed into 10 different sprints each lasting about 1 week. Each sprint will have 1 big feature assigned to it and multiple small things we need to get done as a group and sub-features/tasks for the main feature. essentially we estimate that our sprint velocity will be about 4 to 5 work items per sprint
+We will be breaking the project up to be completed into 10 different sprints each lasting about 1 week. Each sprint will have 1-3 features assigned to it broken into smaller tasks. Essentially we estimate that our sprint velocity will be about 4 to 5 work items per sprint. Have at least 2 meetings each sprint to discuss progress/faults/errors/issues.
 
 
 ## Collaboration Tools
@@ -32,7 +32,7 @@ We will be breaking the project up to be completed into 10 different sprints eac
 As a team, we are using a variety of different tools in order to collaborate effectively with one another including but not limited to :
 * For Communication: Discord and SMS
 * For Progress Management and Work Items: Jira 
-* For software Version Management : Github
+* For software Version Management: Github
 
 
 
