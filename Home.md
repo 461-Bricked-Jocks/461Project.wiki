@@ -5,8 +5,6 @@
 
 ### Jesus Hernandez
 
-4th Year ECE, Software Engineering. 
-
 Jesushernandez61302@gmail.com
 
 ### Kiet Le 
@@ -18,11 +16,11 @@ Kietle24@utexas.edu
 
 ### Claudio Medina
 
+claudio98cm@utexas.edu
 
 ### Bryant Thai
 
 Bryant.thai11@utexas.edu
-
 
 ## Sprint Velocity
 
