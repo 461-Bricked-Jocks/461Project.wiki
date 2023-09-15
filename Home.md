@@ -58,6 +58,7 @@ For the management of the hardware sets, the user will be able to access a front
 ![image](https://github.com/461-Bricked-Jocks/461Project/assets/70403005/caa7711d-ac62-40bb-9b67-b12985d2262b)
 
 Project
+
 For the management of the project, users will be able to see their existing projects, add new ones, delete old projects, and add/remove hardware associated with projects. The project information will be processed through the cloud server backend where it will then be passed into MongoDB for storage.
 
 
