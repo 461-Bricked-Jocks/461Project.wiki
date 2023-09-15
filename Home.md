@@ -13,6 +13,7 @@ Kietle24@utexas.edu
 
 ### Richard Pham
 
+richardphamdq@gmail.com
 
 ### Claudio Medina
 
