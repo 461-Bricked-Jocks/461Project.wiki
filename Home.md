@@ -1,5 +1,6 @@
 # Project Plan - 461 Project wiki!
-
+### Jira Board 
+https://brickedjocks.atlassian.net/jira/software/projects/BJ/boards/1/backlog
 
 ## Team Members
 
