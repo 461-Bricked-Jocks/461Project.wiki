@@ -21,6 +21,7 @@ Kietle24@utexas.edu
 
 ### Bryant Thai
 
+Bryant.thai11@utexas.edu
 
 
 ## Sprint Velocity
