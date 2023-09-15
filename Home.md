@@ -53,5 +53,7 @@ For the login, the user will interact with the front end of our application wher
 
 <img width="643" alt="Login API diagram" src="https://github.com/461-Bricked-Jocks/461Project/assets/77861479/24b3966c-fed9-4b7f-8678-3eac4938fa6d">
 
+For the management of the hardware sets, the user will be able to access a front end portal where they will be able to checkout hardware to use or check-in the hardware to return a certain set they are finished using. The backend will process the users requests and send the code/datasets to the hardware for it to be run, and return the output through the backend and to the frontend where the user can extract what they need.
+
 ![image](https://github.com/461-Bricked-Jocks/461Project/assets/70403005/caa7711d-ac62-40bb-9b67-b12985d2262b)
 
