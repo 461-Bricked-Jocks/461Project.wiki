@@ -48,4 +48,7 @@ Our team will use the recommended software stack:
 
 ## Sketches
 ### Login
+
+For the login, the user will interact with the front end of our application where they will be able to create a new user, log in as an existing user, or reset their password if they have forgotten it. The information will be modified and used with the backend of our program before encrypting and storing in our MangoDB database.
+
 <img width="643" alt="Login API diagram" src="https://github.com/461-Bricked-Jocks/461Project/assets/77861479/24b3966c-fed9-4b7f-8678-3eac4938fa6d">
