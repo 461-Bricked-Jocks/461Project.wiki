@@ -45,3 +45,7 @@ Our team will use the recommended software stack:
 * Front End Software = React.js + HTML + CSS
 * Database = MongoDB
 * Deployment = Heroku (tentative to change to a cloud provider)
+
+## Sketches
+### Login
+<img width="643" alt="Login API diagram" src="https://github.com/461-Bricked-Jocks/461Project/assets/77861479/24b3966c-fed9-4b7f-8678-3eac4938fa6d">
