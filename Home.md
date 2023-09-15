@@ -61,5 +61,6 @@ Project
 
 For the management of the project, users will be able to see their existing projects, add new ones, delete old projects, and add/remove hardware associated with projects. The project information will be processed through the cloud server backend where it will then be passed into MongoDB for storage.
 
+<img width="825" alt="Screen_Shot_2023-09-14_at_8 15 58_PM" src="https://github.com/461-Bricked-Jocks/461Project/assets/60265002/82978414-ec4a-4eb3-80dc-9b175c268bbb">
 
 
