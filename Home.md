@@ -64,7 +64,3 @@ For the management of the project, users will be able to see their existing proj
 
 <img width="825" alt="Screen_Shot_2023-09-14_at_8 15 58_PM" src="https://github.com/461-Bricked-Jocks/461Project/assets/60265002/82978414-ec4a-4eb3-80dc-9b175c268bbb">
 
-For the accessing of the datasets, the user will be able to see a list of datasets which they have the option to download. If they choose to download it will create a data request which is send to the backend through physionet.org which will return a dataset to the user.
-
-![](https://cdn.discordapp.com/attachments/1149498427156205670/1152049934120521770/image.png)
-
