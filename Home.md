@@ -2,6 +2,9 @@
 ### Jira Board 
 https://brickedjocks.atlassian.net/jira/software/projects/BJ/boards/1/backlog
 
+### User Documentation
+https://docs.google.com/document/d/19GMd9Df-1ozd7_H0OzU40frUTjyCUoiksriY473yGgc/edit?usp=sharing
+
 ## Team Members
 
 ### Jesus Hernandez
